@@ -1,6 +1,6 @@
 # CS50 Cybersecurity (Harvard)
 
-> 🇪🇸 [Versión en español](../README.md)
+> 🇪🇸 [Versión en español](../README.md) · 📁 Part of my [cybersecurity portfolio](https://github.com/nievesnu/cybersecurity-portfolio)
 
 - **Course:** [CS50 Cybersecurity – Full Course](https://www.youtube.com/watch?v=9HOpanT0GRs) (full video on YouTube)
 - **Instructor:** David Malan (Harvard)
